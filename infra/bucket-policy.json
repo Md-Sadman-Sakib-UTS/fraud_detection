@@ -1,0 +1,19 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "AllowAccountList",
+      "Effect": "Allow",
+      "Principal": { "AWS": "arn:aws:iam::476114119507:root" },
+      "Action": ["s3:ListBucket","s3:GetBucketLocation"],
+      "Resource": "arn:aws:s3:::fraudwatch-18133"
+    },
+    {
+      "Sid": "AllowAccountGetObject",
+      "Effect": "Allow",
+      "Principal": { "AWS": "arn:aws:iam::476114119507:root" },
+      "Action": ["s3:GetObject","s3:GetObjectVersion"],
+      "Resource": "arn:aws:s3:::fraudwatch-18133/*"
+    }
+  ]
+}

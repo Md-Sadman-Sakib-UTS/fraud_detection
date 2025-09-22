@@ -1,0 +1,6 @@
+boto3
+joblib
+kaggle
+numpy
+pandas
+scikit-learn

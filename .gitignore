@@ -1,0 +1,32 @@
+# Python caches and artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+.venv_sklearn12/
+
+# Environment & secrets
+.env
+.env.*
+kaggle.json
+
+# Data files (keep structure, ignore raw datasets)
+data/raw/*
+!data/raw/.gitkeep
+
+# Node / frontend build artifacts
+node_modules/
+frontend/app/fraudwatch-ui/.env
+frontend/app/fraudwatch-ui/.env.local
+frontend/app/fraudwatch-ui/node_modules/
+frontend/app/fraudwatch-ui/dist/
+
+infra/dist/
+infra/cdk.out/
+# OS / editor
+.DS_Store
+*.swp
+site-policy.json
